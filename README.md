@@ -28,6 +28,21 @@
 ### 1. 打开网站
 直接在浏览器中打开 `index.html` 文件即可使用。
 
+### 使用 Docker 部署
+
+需要安装 Docker Engine 和 Docker Compose。在项目目录运行：
+
+```bash
+docker compose up -d --build
+```
+
+网站会通过端口 `8088` 提供服务：
+
+- 本机访问：`http://localhost:8088`
+- 部署到服务器后：`http://<服务器地址>:8088`
+
+确保服务器防火墙和云端安全组允许 TCP `8088` 入站。更新项目后再次运行 `docker compose up -d --build`；停止服务运行 `docker compose down`。
+
 ### 2. 选择语言
 - 点击左侧语言选择器选择源语言
 - 点击右侧语言选择器选择目标语言
